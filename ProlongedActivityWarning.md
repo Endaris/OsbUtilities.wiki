@@ -29,7 +29,7 @@ The sprite fades in for the first time at 23165. Commands before that cause the 
 
 The sprite fades out for the last time at 34731. Commands that last beyond that cause the sprite to be active for a longer time than necessary. The effect of the last movement command is only visible for a fraction of time. It should be checked whether it is possible to end it early to minimize the prolonged active time.
 
-The prolonged activity of this sprite is 
+The prolonged activity of this sprite is `(39073 - 8995) - (34731 - 23165) = 18514`. As this makes up more than half the active time of the sprite, this would evaluate to a warning level of 5.
 
 
 ### False positives

@@ -84,3 +84,5 @@ Sprite,Background,Centre,"sb\flowey2.png",0,0
 ```
 
 In this case the last Move and Rotate commands surpass the visible time of the sprite. Because of the easing, changing the endtime and endvalue would result in a different movement. For this reason the endtime cannot be reduced and the invisible time is necessary to achieve the desired visuals.
+
+Furthermore all sprites that don't have any commands will get flagged with a level 5 FadeOutWarning. When the original background is added to the .osb in order to remove it but has no commands attached it will result in a false positive..
